@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Env / secrets
+.env
+.env.local
+*.local
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+.claude/
+
+# Logs / data
+*.log
+*.db
+*.sqlite3
+
+# Local data / credentials (PII — never commit)
+accounts.csv
+login:pass.csv
+data/
+*.csv
+!cities.txt
